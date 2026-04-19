@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+/* LOGIN */
+.login-box {
+    text-align: center;
+    padding: 10px;
+    background: #eee;
+}
+
+.login-box input {
+    padding: 5px;
+}
+
+/* HEADER */
+header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    backdrop-filter: blur(10px);
+    background: rgba(0,0,0,0.6);
+    color: white;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background: url('https://source.unsplash.com/1600x900/?restaurant') no-repeat center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+button {
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #ff4d4d, #ff9900);
+    border: none;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* MENU */
+#menu {
+    padding: 40px;
+    text-align: center;
+}
+
+.menu-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.item {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 260px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.item:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+.item h3 {
+    margin: 10px;
+}
+
+.item p {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.item:hover {
+    transform: translateY(-8px);
+}
+
+.item img {
+    width: 100%;
+}
+
+/* CART */
+#cart {
+    padding: 40px;
+    text-align: center;
+    background: #fff3e0;
+}
+
+#cart ul {
+    list-style: none;
+}
+
+#cart li {
+    margin: 10px;
+}
+
+/* CONTACT */
+#contact {
+    padding: 40px;
+    text-align: center;
+}
+
+iframe {
+    width: 100%;
+    height: 200px;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+.item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* .hero {
+    height: 80vh;
+    background: url('images/hero.jpg') no-repeat center/cover;
+} */
+/* .hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('images/hero.jpg') no-repeat center/cover;
+    color: white;
+} */
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/hero.jpg') no-repeat center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 1s;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.dark {
+    background: #121212;
+    color: white;
+}

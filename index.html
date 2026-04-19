@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spice Delight</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div class="login-box">
+    <input type="text" id="username" placeholder="Enter Name">
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- HEADER -->
+<header>
+    <h1>Spice Delight</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#cart">Cart</a>
+    </nav>
+    <button onclick="toggleDark()">🌙</button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Order Food Anytime, Anywhere</h2>
+    <p>Fresh. Fast. Delicious.</p>
+    <button onclick="orderNow()">Order Now</button>
+</section>
+
+<!-- MENU -->
+ <section id="menu" class="fade-in"></section>
+<section id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu-container">
+
+        <div class="item">
+    <img src="images/paneer.jpg" alt="Paneer Butter Masala">
+    <h3>Paneer Butter Masala</h3>
+    <p>₹250</p>
+    <button onclick="addToCart('Paneer Butter Masala',250)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/biryani.jpg" alt="Veg Biryani">
+    <h3>Veg Biryani</h3>
+    <p>₹200</p>
+    <button onclick="addToCart('Veg Biryani',200)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/chicken.jpg" alt="Chicken Curry">
+    <h3>Chicken Curry</h3>
+    <p>₹300</p>
+    <button onclick="addToCart('Chicken Curry',300)">Add to Cart</button>
+</div>
+
+    </div>
+</section>
+
+<!-- CART -->
+<section id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <h3 id="total">Total: ₹0</h3>
+    <button onclick="checkout()">Checkout</button>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>📍 Ghaziabad</p>
+
+    <iframe src="https://maps.google.com/maps?q=ghaziabad&output=embed"></iframe>
+</section>
+
+<footer>
+    <p>© 2026 Spice Delight</p>
+</footer>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
